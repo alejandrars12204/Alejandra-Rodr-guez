@@ -1,0 +1,1 @@
+Assets of my profile
