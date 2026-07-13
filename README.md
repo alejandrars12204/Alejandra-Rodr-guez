@@ -3,3 +3,9 @@
 </div>
 <img src="assets/banner_github.png" width="100%" alt="Banner">
 
+## About me
+
+- I'm finishing my career in Systems Engineering
+- Aspiring Data Analyst
+- Bilingual (English - Spanish)
+- Knowledge in AI and Machine Learning
